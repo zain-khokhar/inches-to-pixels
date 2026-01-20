@@ -15,7 +15,7 @@ export default function Footer() {
           
           {/* Brand Column */}
           <div className="lg:col-span-1">
-            <Link href="/" className="inline-block group mb-4">
+            <Link href="/" prefetch={false} className="inline-block group mb-4">
               <img 
                 src="/logo.png" 
                 alt="Logo" 
@@ -52,28 +52,32 @@ export default function Footer() {
             <h3 className="text-slate-800 font-semibold text-sm mb-4">Converters</h3>
             <nav className="flex flex-col gap-2.5" aria-label="Converter Links">
               <Link 
-                href="/" 
+                href="/"
+                prefetch={false}
                 className="text-slate-500 hover:text-slate-800 transition-colors text-xs flex items-center gap-2 group"
               >
                 <span className="w-1 h-1 rounded-full bg-cyan-500/50 group-hover:bg-cyan-500 transition-colors" />
                 Inches ↔ Pixels
               </Link>
               <Link 
-                href="/mm-to-pixels" 
+                href="/mm-to-pixels"
+                prefetch={false}
                 className="text-slate-500 hover:text-slate-800 transition-colors text-xs flex items-center gap-2 group"
               >
                 <span className="w-1 h-1 rounded-full bg-cyan-500/50 group-hover:bg-cyan-500 transition-colors" />
                 MM ↔ Pixels
               </Link>
               <Link 
-                href="/cm-to-pixels" 
+                href="/cm-to-pixels"
+                prefetch={false}
                 className="text-slate-500 hover:text-slate-800 transition-colors text-xs flex items-center gap-2 group"
               >
                 <span className="w-1 h-1 rounded-full bg-cyan-500/50 group-hover:bg-cyan-500 transition-colors" />
                 CM ↔ Pixels
               </Link>
               <Link 
-                href="/pt-to-pixels" 
+                href="/pt-to-pixels"
+                prefetch={false}
                 className="text-slate-500 hover:text-slate-800 transition-colors text-xs flex items-center gap-2 group"
               >
                 <span className="w-1 h-1 rounded-full bg-cyan-500/50 group-hover:bg-cyan-500 transition-colors" />
@@ -87,14 +91,16 @@ export default function Footer() {
             <h3 className="text-slate-800 font-semibold text-sm mb-4">Quick Links</h3>
             <nav className="flex flex-col gap-2.5" aria-label="Quick Links">
               <Link 
-                href="/about" 
+                href="/about"
+                prefetch={false}
                 className="text-slate-500 hover:text-slate-800 transition-colors text-xs flex items-center gap-2 group"
               >
                 <span className="w-1 h-1 rounded-full bg-purple-500/50 group-hover:bg-purple-500 transition-colors" />
                 About Us
               </Link>
               <Link 
-                href="/contact" 
+                href="/contact"
+                prefetch={false}
                 className="text-slate-500 hover:text-slate-800 transition-colors text-xs flex items-center gap-2 group"
               >
                 <span className="w-1 h-1 rounded-full bg-purple-500/50 group-hover:bg-purple-500 transition-colors" />
@@ -108,18 +114,36 @@ export default function Footer() {
             <h3 className="text-slate-800 font-semibold text-sm mb-4">Legal</h3>
             <nav className="flex flex-col gap-2.5" aria-label="Legal Links">
               <Link 
-                href="/privacy" 
+                href="/privacy"
+                prefetch={false}
                 className="text-slate-500 hover:text-slate-800 transition-colors text-xs flex items-center gap-2 group"
               >
                 <span className="w-1 h-1 rounded-full bg-slate-400/50 group-hover:bg-slate-400 transition-colors" />
                 Privacy Policy
               </Link>
               <Link 
-                href="/terms" 
+                href="/terms"
+                prefetch={false}
                 className="text-slate-500 hover:text-slate-800 transition-colors text-xs flex items-center gap-2 group"
               >
                 <span className="w-1 h-1 rounded-full bg-slate-400/50 group-hover:bg-slate-400 transition-colors" />
                 Terms of Service
+              </Link>
+              <Link 
+                href="/disclaimer"
+                prefetch={false}
+                className="text-slate-500 hover:text-slate-800 transition-colors text-xs flex items-center gap-2 group"
+              >
+                <span className="w-1 h-1 rounded-full bg-slate-400/50 group-hover:bg-slate-400 transition-colors" />
+                Disclaimer
+              </Link>
+              <Link 
+                href="/cookies"
+                prefetch={false}
+                className="text-slate-500 hover:text-slate-800 transition-colors text-xs flex items-center gap-2 group"
+              >
+                <span className="w-1 h-1 rounded-full bg-slate-400/50 group-hover:bg-slate-400 transition-colors" />
+                Cookie Policy
               </Link>
             </nav>
           </div>

@@ -40,7 +40,8 @@ export default function Header() {
       >
         {/* Logo */}
         <Link 
-          href="/" 
+          href="/"
+          prefetch={false}
           className="flex items-center"
           aria-label="Inches to Pixels - Home"
         >
@@ -80,6 +81,7 @@ export default function Header() {
                   <Link
                     key={link.href}
                     href={link.href}
+                    prefetch={false}
                     className={`block px-4 py-2 text-sm transition-colors ${
                       isActive(link.href)
                         ? 'text-cyan-600 bg-cyan-500/10'
@@ -99,6 +101,7 @@ export default function Header() {
             <Link
               key={link.href}
               href={link.href}
+              prefetch={false}
               className={`relative py-2 transition-colors duration-200 group ${
                 isActive(link.href) 
                   ? 'text-cyan-600' 
@@ -154,6 +157,7 @@ export default function Header() {
             <Link
               key={link.href}
               href={link.href}
+              prefetch={false}
               className={`py-2 px-4 rounded-lg transition-colors ${
                 isActive(link.href)
                   ? 'text-cyan-600 bg-cyan-500/10'
@@ -171,6 +175,7 @@ export default function Header() {
             <Link
               key={link.href}
               href={link.href}
+              prefetch={false}
               className={`py-2 px-4 rounded-lg transition-colors ${
                 isActive(link.href)
                   ? 'text-cyan-600 bg-cyan-500/10'
