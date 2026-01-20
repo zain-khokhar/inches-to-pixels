@@ -38,8 +38,8 @@ export default function ContactPage() {
         <section className="section relative overflow-hidden">
           {/* Background Effects */}
           <div className="absolute inset-0 pointer-events-none">
-            <div className="absolute top-0 left-1/4 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl" />
-            <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl" />
+            <div className="absolute top-0 left-1/4 w-96 h-96 bg-cyan-500/5 rounded-full blur-3xl" />
+            <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-purple-500/5 rounded-full blur-3xl" />
           </div>
 
           <div className="container relative z-10">
@@ -47,7 +47,7 @@ export default function ContactPage() {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
                 Get in <span className="gradient-text">Touch</span>
               </h1>
-              <p className="text-white/60 text-lg md:text-xl leading-relaxed">
+              <p className="text-slate-500 text-lg md:text-xl leading-relaxed">
                 Have questions, feedback, or suggestions? We&apos;d love to hear from you. 
                 Our team is here to help.
               </p>
@@ -56,7 +56,7 @@ export default function ContactPage() {
         </section>
 
         {/* Contact Form Section */}
-        <section className="section border-t border-white/5">
+        <section className="section border-t border-slate-200">
           <div className="container">
             <div className="max-w-4xl mx-auto">
               <div className="grid lg:grid-cols-5 gap-8">
@@ -65,13 +65,13 @@ export default function ContactPage() {
                   <div className="glass-card p-6">
                     <div className="flex items-center gap-4 mb-4">
                       <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-cyan-500/20 to-purple-500/20 flex items-center justify-center">
-                        <svg className="w-5 h-5 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg className="w-5 h-5 text-cyan-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                         </svg>
                       </div>
                       <div>
-                        <h3 className="text-white font-semibold">Email Us</h3>
-                        <p className="text-white/50 text-sm">hello@inchestopixels.com</p>
+                        <h3 className="text-slate-800 font-semibold">Email Us</h3>
+                        <p className="text-slate-500 text-sm">hello@inchestopixels.com</p>
                       </div>
                     </div>
                   </div>
@@ -79,22 +79,22 @@ export default function ContactPage() {
                   <div className="glass-card p-6">
                     <div className="flex items-center gap-4 mb-4">
                       <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-cyan-500/20 to-purple-500/20 flex items-center justify-center">
-                        <svg className="w-5 h-5 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg className="w-5 h-5 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                         </svg>
                       </div>
                       <div>
-                        <h3 className="text-white font-semibold">Response Time</h3>
-                        <p className="text-white/50 text-sm">Usually within 24 hours</p>
+                        <h3 className="text-slate-800 font-semibold">Response Time</h3>
+                        <p className="text-slate-500 text-sm">Usually within 24 hours</p>
                       </div>
                     </div>
                   </div>
 
                   <div className="glass-card p-6">
-                    <h3 className="text-white font-semibold mb-3">Quick Links</h3>
+                    <h3 className="text-slate-800 font-semibold mb-3">Quick Links</h3>
                     <ul className="space-y-2">
                       <li>
-                        <a href="/" className="text-white/50 hover:text-cyan-400 transition-colors text-sm flex items-center gap-2">
+                        <a href="/" className="text-slate-500 hover:text-cyan-600 transition-colors text-sm flex items-center gap-2">
                           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                           </svg>
@@ -102,7 +102,7 @@ export default function ContactPage() {
                         </a>
                       </li>
                       <li>
-                        <a href="/about" className="text-white/50 hover:text-cyan-400 transition-colors text-sm flex items-center gap-2">
+                        <a href="/about" className="text-slate-500 hover:text-cyan-600 transition-colors text-sm flex items-center gap-2">
                           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                           </svg>
@@ -116,17 +116,17 @@ export default function ContactPage() {
                 {/* Contact Form */}
                 <div className="lg:col-span-3">
                   <div className="glass-card p-6 md:p-8">
-                    <h2 className="text-2xl font-bold text-white mb-6">Send us a Message</h2>
+                    <h2 className="text-2xl font-bold text-slate-800 mb-6">Send us a Message</h2>
                     
                     {status === 'success' ? (
                       <div className="text-center py-12">
                         <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-green-500/20 flex items-center justify-center">
-                          <svg className="w-8 h-8 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <svg className="w-8 h-8 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                           </svg>
                         </div>
-                        <h3 className="text-xl font-semibold text-white mb-2">Message Sent!</h3>
-                        <p className="text-white/60 mb-6">Thank you for reaching out. We&apos;ll get back to you soon.</p>
+                        <h3 className="text-xl font-semibold text-slate-800 mb-2">Message Sent!</h3>
+                        <p className="text-slate-500 mb-6">Thank you for reaching out. We&apos;ll get back to you soon.</p>
                         <button 
                           onClick={() => setStatus('idle')} 
                           className="btn-secondary"
@@ -138,8 +138,8 @@ export default function ContactPage() {
                       <form onSubmit={handleSubmit} className="space-y-5">
                         <div className="grid md:grid-cols-2 gap-5">
                           <div>
-                            <label htmlFor="name" className="block text-white/70 text-sm mb-2 font-medium">
-                              Your Name <span className="text-red-400">*</span>
+                            <label htmlFor="name" className="block text-slate-600 text-sm mb-2 font-medium">
+                              Your Name <span className="text-red-500">*</span>
                             </label>
                             <input
                               type="text"
@@ -153,8 +153,8 @@ export default function ContactPage() {
                             />
                           </div>
                           <div>
-                            <label htmlFor="email" className="block text-white/70 text-sm mb-2 font-medium">
-                              Email Address <span className="text-red-400">*</span>
+                            <label htmlFor="email" className="block text-slate-600 text-sm mb-2 font-medium">
+                              Email Address <span className="text-red-500">*</span>
                             </label>
                             <input
                               type="email"
@@ -170,7 +170,7 @@ export default function ContactPage() {
                         </div>
 
                         <div>
-                          <label htmlFor="subject" className="block text-white/70 text-sm mb-2 font-medium">
+                          <label htmlFor="subject" className="block text-slate-600 text-sm mb-2 font-medium">
                             Subject
                           </label>
                           <input
@@ -185,8 +185,8 @@ export default function ContactPage() {
                         </div>
 
                         <div>
-                          <label htmlFor="message" className="block text-white/70 text-sm mb-2 font-medium">
-                            Message <span className="text-red-400">*</span>
+                          <label htmlFor="message" className="block text-slate-600 text-sm mb-2 font-medium">
+                            Message <span className="text-red-500">*</span>
                           </label>
                           <textarea
                             id="message"

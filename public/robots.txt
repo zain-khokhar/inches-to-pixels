@@ -1,0 +1,11 @@
+# Robots.txt for inchestopixels.com
+
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://inchestopixels.com/sitemap.xml
+
+# Disallow admin and API routes (if any)
+Disallow: /api/

@@ -20,8 +20,8 @@ export default function AboutPage() {
         <section className="section relative overflow-hidden">
           {/* Background Effects */}
           <div className="absolute inset-0 pointer-events-none">
-            <div className="absolute top-0 right-1/4 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl" />
-            <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl" />
+            <div className="absolute top-0 right-1/4 w-96 h-96 bg-purple-500/5 rounded-full blur-3xl" />
+            <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-cyan-500/5 rounded-full blur-3xl" />
           </div>
 
           <div className="container relative z-10">
@@ -29,7 +29,7 @@ export default function AboutPage() {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
                 About <span className="gradient-text">Inches to Pixels</span>
               </h1>
-              <p className="text-white/60 text-lg md:text-xl leading-relaxed">
+              <p className="text-slate-500 text-lg md:text-xl leading-relaxed">
                 We built a simple, powerful tool to help designers, photographers, and 
                 professionals convert measurements accurately every time, instantly, for free.
               </p>
@@ -38,24 +38,24 @@ export default function AboutPage() {
         </section>
 
         {/* Mission Section */}
-        <section className="section border-t border-white/5">
+        <section className="section border-t border-slate-200">
           <div className="container">
             <div className="max-w-4xl mx-auto">
               <div className="glass-card p-8 md:p-12">
                 <div className="flex items-center gap-4 mb-6">
                   <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-cyan-500/20 to-purple-500/20 flex items-center justify-center">
-                    <svg className="w-6 h-6 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg className="w-6 h-6 text-cyan-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
                     </svg>
                   </div>
-                  <h2 className="text-2xl md:text-3xl font-bold text-white">Our Mission</h2>
+                  <h2 className="text-2xl md:text-3xl font-bold text-slate-800">Our Mission</h2>
                 </div>
-                <p className="text-white/70 text-lg leading-relaxed mb-6">
+                <p className="text-slate-600 text-lg leading-relaxed mb-6">
                   Converting between inches and pixels shouldn&apos;t require complex calculations or 
                   expensive software. We created this tool to provide instant, accurate conversions 
                   for anyone working with digital images and print media.
                 </p>
-                <p className="text-white/60 leading-relaxed">
+                <p className="text-slate-500 leading-relaxed">
                   Whether you&apos;re preparing images for a professional print job, designing graphics 
                   for the web, or simply need to know how many pixels make up an inch at a specific 
                   DPI, our converter delivers the answer in milliseconds.
@@ -66,7 +66,7 @@ export default function AboutPage() {
         </section>
 
         {/* Why Choose Us */}
-        <section className="section border-t border-white/5">
+        <section className="section border-t border-slate-200">
           <div className="container">
             <div className="max-w-4xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
@@ -131,12 +131,12 @@ export default function AboutPage() {
                   }
                 ].map((feature) => (
                   <div key={feature.title} className="glass-card p-6 flex gap-4">
-                    <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-cyan-500/20 to-purple-500/20 flex items-center justify-center flex-shrink-0 text-cyan-400">
+                    <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-cyan-500/20 to-purple-500/20 flex items-center justify-center flex-shrink-0 text-cyan-600">
                       {feature.icon}
                     </div>
                     <div>
-                      <h3 className="text-white font-semibold text-lg mb-2">{feature.title}</h3>
-                      <p className="text-white/50 text-sm">{feature.description}</p>
+                      <h3 className="text-slate-800 font-semibold text-lg mb-2">{feature.title}</h3>
+                      <p className="text-slate-500 text-sm">{feature.description}</p>
                     </div>
                   </div>
                 ))}
@@ -146,13 +146,13 @@ export default function AboutPage() {
         </section>
 
         {/* Our Commitment */}
-        <section className="section border-t border-white/5">
+        <section className="section border-t border-slate-200">
           <div className="container">
             <div className="max-w-4xl mx-auto text-center">
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
                 Our <span className="gradient-text">Commitment</span>
               </h2>
-              <p className="text-white/60 text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
+              <p className="text-slate-500 text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
                 We&apos;re committed to keeping this tool free, fast, and accurate. 
                 Our goal is to be the most reliable inches to pixels converter 
                 on the web trusted by professionals worldwide.

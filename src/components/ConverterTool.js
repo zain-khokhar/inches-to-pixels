@@ -84,9 +84,9 @@ export default function ConverterTool() {
           <span className="gradient-text">
             {mode === 'inchesToPixels' ? 'Inches to Pixels' : 'Pixels to Inches'}
           </span>
-          <span className="text-white"> Converter</span>
+          <span className="text-slate-800"> Converter</span>
         </h1>
-        <p className="text-white/60 text-sm md:text-base">
+        <p className="text-slate-500 text-sm md:text-base">
           Convert instantly at any DPI resolution
         </p>
       </div>
@@ -95,21 +95,21 @@ export default function ConverterTool() {
       <div className="flex justify-center mb-8">
         <button
           onClick={toggleMode}
-          className="group flex items-center gap-3 px-6 py-3 rounded-full bg-white/5 border border-white/10 hover:border-white/20 transition-all"
+          className="group flex items-center gap-3 px-6 py-3 rounded-full bg-slate-100 border border-slate-200 hover:border-slate-300 transition-all"
           aria-label="Switch conversion direction"
         >
-          <span className={`transition-colors ${mode === 'inchesToPixels' ? 'text-cyan-400' : 'text-white/50'}`}>
+          <span className={`transition-colors ${mode === 'inchesToPixels' ? 'text-cyan-600' : 'text-slate-400'}`}>
             Inches
           </span>
           <svg 
-            className="w-5 h-5 text-white/40 group-hover:text-white/70 transition-colors" 
+            className="w-5 h-5 text-slate-400 group-hover:text-slate-600 transition-colors" 
             fill="none" 
             stroke="currentColor" 
             viewBox="0 0 24 24"
           >
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
           </svg>
-          <span className={`transition-colors ${mode === 'pixelsToInches' ? 'text-purple-400' : 'text-white/50'}`}>
+          <span className={`transition-colors ${mode === 'pixelsToInches' ? 'text-purple-600' : 'text-slate-400'}`}>
             Pixels
           </span>
         </button>
@@ -119,7 +119,7 @@ export default function ConverterTool() {
       <div className="space-y-6">
         {/* Input Field */}
         <div className="relative">
-          <label htmlFor="converter-input" className="block text-white/70 text-sm mb-2 font-medium">
+          <label htmlFor="converter-input" className="block text-slate-600 text-sm mb-2 font-medium">
             Enter {mode === 'inchesToPixels' ? 'Inches' : 'Pixels'}
           </label>
           <div className="relative">
@@ -136,14 +136,14 @@ export default function ConverterTool() {
             />
             <span 
               id="input-unit"
-              className="absolute right-5 top-1/2 -translate-y-1/2 text-white/40 text-sm"
+              className="absolute right-5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"
             >
               {mode === 'inchesToPixels' ? 'in' : 'px'}
             </span>
             {inputValue && (
               <button
                 onClick={handleClear}
-                className="absolute right-12 top-1/2 -translate-y-1/2 text-white/40 hover:text-white/70 transition-colors"
+                className="absolute right-12 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 transition-colors"
                 aria-label="Clear input"
               >
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -156,7 +156,7 @@ export default function ConverterTool() {
 
         {/* DPI Selection */}
         <div>
-          <label htmlFor="dpi-select" className="block text-white/70 text-sm mb-2 font-medium">
+          <label htmlFor="dpi-select" className="block text-slate-600 text-sm mb-2 font-medium">
             DPI (Dots Per Inch)
           </label>
           <select
@@ -164,7 +164,7 @@ export default function ConverterTool() {
             value={isCustomDpi ? 'custom' : dpi}
             onChange={(e) => handleDpiChange(e.target.value)}
             className="input-field cursor-pointer appearance-none text-base"
-            style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23666'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E")`, backgroundRepeat: 'no-repeat', backgroundPosition: 'right 1rem center', backgroundSize: '1.5rem' }}
+            style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%2364748b'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E")`, backgroundRepeat: 'no-repeat', backgroundPosition: 'right 1rem center', backgroundSize: '1.5rem' }}
           >
             {DPI_PRESETS.map((preset) => (
               <option key={preset.value} value={preset.value}>
@@ -177,7 +177,7 @@ export default function ConverterTool() {
         {/* Custom DPI Input */}
         {isCustomDpi && (
           <div>
-            <label htmlFor="custom-dpi" className="block text-white/70 text-sm mb-2 font-medium">
+            <label htmlFor="custom-dpi" className="block text-slate-600 text-sm mb-2 font-medium">
               Custom DPI Value
             </label>
             <input
@@ -194,13 +194,13 @@ export default function ConverterTool() {
         )}
 
         {/* Result Display */}
-        <div className="relative mt-6 p-5 rounded-xl bg-gradient-to-br from-cyan-500/10 to-purple-500/10 border border-white/10">
+        <div className="relative mt-6 p-5 rounded-xl bg-gradient-to-br from-cyan-500/10 to-purple-500/10 border border-slate-200">
           <div className="text-center">
-            <p className="text-white/60 text-xs mb-1">Result</p>
+            <p className="text-slate-500  mb-1 text-3xl md:text-2xl">Result</p>
             <p className="text-3xl md:text-4xl font-bold gradient-text mb-1">
               {formatNumber(result, 4)}
-            </p>
-            <p className="text-white/50 text-xs">
+            </p> 
+            <p className="text-slate-400  text-3xl md:text-2xl"> 
               {mode === 'inchesToPixels' ? 'pixels' : 'inches'}
             </p>
           </div>
@@ -209,15 +209,15 @@ export default function ConverterTool() {
           <div className="absolute top-4 right-4">
             <button
               onClick={handleCopy}
-              className="relative p-2 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 transition-all group"
+              className="relative p-2 rounded-lg bg-white hover:bg-slate-50 border border-slate-200 transition-all group"
               aria-label="Copy result to clipboard"
             >
               {copied ? (
-                <svg className="w-5 h-5 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                 </svg>
               ) : (
-                <svg className="w-5 h-5 text-white/40 group-hover:text-white/70" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className="w-5 h-5 text-slate-400 group-hover:text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
                 </svg>
               )}
@@ -227,13 +227,13 @@ export default function ConverterTool() {
                 className={`absolute -top-10 left-1/2 -translate-x-1/2 px-2 py-1 text-xs font-medium rounded-md whitespace-nowrap transition-all duration-200 ${
                   copied 
                     ? 'opacity-100 translate-y-0 bg-green-500 text-white' 
-                    : 'opacity-0 translate-y-1 bg-white/10 text-white/70 group-hover:opacity-100 group-hover:translate-y-0'
+                    : 'opacity-0 translate-y-1 bg-slate-700 text-white group-hover:opacity-100 group-hover:translate-y-0'
                 }`}
               >
                 {copied ? 'Copied!' : 'Copy'}
                 <span 
                   className={`absolute top-full left-1/2 -translate-x-1/2 border-4 border-transparent ${
-                    copied ? 'border-t-green-500' : 'border-t-white/10'
+                    copied ? 'border-t-green-500' : 'border-t-slate-700'
                   }`}
                 />
               </span>
@@ -243,7 +243,7 @@ export default function ConverterTool() {
 
         {/* Formula Explanation */}
         <div className="text-center pt-3">
-          <p className="text-white/40 text-xs">
+          <p className="text-slate-400 text-xs">
             {mode === 'inchesToPixels' 
               ? `Formula: ${inputValue || '0'} inches × ${activeDpi} DPI = ${formatNumber(result)} pixels`
               : `Formula: ${inputValue || '0'} pixels ÷ ${activeDpi} DPI = ${formatNumber(result, 4)} inches`

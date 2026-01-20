@@ -89,3 +89,91 @@ export function getSizeInPixels(sizeName, dpi = 96) {
     label: size.name
   };
 }
+
+// ========================================
+// Additional Unit Conversions
+// ========================================
+
+// Constants for unit conversions
+export const MM_PER_INCH = 25.4;
+export const CM_PER_INCH = 2.54;
+export const PT_PER_INCH = 72;
+
+/**
+ * Convert millimeters to pixels
+ * @param {number} mm - The value in millimeters
+ * @param {number} dpi - Dots per inch (resolution)
+ * @returns {number} The value in pixels
+ */
+export function mmToPixels(mm, dpi = 96) {
+  if (typeof mm !== 'number' || typeof dpi !== 'number') return 0;
+  if (mm < 0 || dpi <= 0) return 0;
+  const inches = mm / MM_PER_INCH;
+  return Math.round(inches * dpi * 100) / 100;
+}
+
+/**
+ * Convert pixels to millimeters
+ * @param {number} pixels - The value in pixels
+ * @param {number} dpi - Dots per inch (resolution)
+ * @returns {number} The value in millimeters
+ */
+export function pixelsToMM(pixels, dpi = 96) {
+  if (typeof pixels !== 'number' || typeof dpi !== 'number') return 0;
+  if (pixels < 0 || dpi <= 0) return 0;
+  const inches = pixels / dpi;
+  return Math.round(inches * MM_PER_INCH * 10000) / 10000;
+}
+
+/**
+ * Convert centimeters to pixels
+ * @param {number} cm - The value in centimeters
+ * @param {number} dpi - Dots per inch (resolution)
+ * @returns {number} The value in pixels
+ */
+export function cmToPixels(cm, dpi = 96) {
+  if (typeof cm !== 'number' || typeof dpi !== 'number') return 0;
+  if (cm < 0 || dpi <= 0) return 0;
+  const inches = cm / CM_PER_INCH;
+  return Math.round(inches * dpi * 100) / 100;
+}
+
+/**
+ * Convert pixels to centimeters
+ * @param {number} pixels - The value in pixels
+ * @param {number} dpi - Dots per inch (resolution)
+ * @returns {number} The value in centimeters
+ */
+export function pixelsToCM(pixels, dpi = 96) {
+  if (typeof pixels !== 'number' || typeof dpi !== 'number') return 0;
+  if (pixels < 0 || dpi <= 0) return 0;
+  const inches = pixels / dpi;
+  return Math.round(inches * CM_PER_INCH * 10000) / 10000;
+}
+
+/**
+ * Convert points to pixels
+ * @param {number} pt - The value in points
+ * @param {number} dpi - Dots per inch (resolution)
+ * @returns {number} The value in pixels
+ */
+export function ptToPixels(pt, dpi = 96) {
+  if (typeof pt !== 'number' || typeof dpi !== 'number') return 0;
+  if (pt < 0 || dpi <= 0) return 0;
+  const inches = pt / PT_PER_INCH;
+  return Math.round(inches * dpi * 100) / 100;
+}
+
+/**
+ * Convert pixels to points
+ * @param {number} pixels - The value in pixels
+ * @param {number} dpi - Dots per inch (resolution)
+ * @returns {number} The value in points
+ */
+export function pixelsToPT(pixels, dpi = 96) {
+  if (typeof pixels !== 'number' || typeof dpi !== 'number') return 0;
+  if (pixels < 0 || dpi <= 0) return 0;
+  const inches = pixels / dpi;
+  return Math.round(inches * PT_PER_INCH * 10000) / 10000;
+}
+

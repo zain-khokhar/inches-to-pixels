@@ -1,5 +1,3 @@
-'use client';
-
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import ConverterTool from '@/components/ConverterTool';
@@ -39,9 +37,9 @@ export default function Home() {
           <section className="section">
             <div className="max-w-4xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-bold text-center mb-4">
-                <span className="gradient-text">How to Convert</span> Inches to Pixels
+                <span className="gradient-text">How to Convert Inches to Pixels</span>
               </h2>
-              <p className="text-white/60 text-center mb-12 max-w-2xl mx-auto">
+              <p className="text-slate-500 text-center mb-12 max-w-2xl mx-auto">
                 Converting inches to pixels is essential for web design, print preparation, and digital graphics. 
                 Our free online inches to pixels converter makes this calculation instant and accurate.
               </p>
@@ -68,8 +66,8 @@ export default function Home() {
                     <div className="w-12 h-12 mx-auto mb-4 rounded-full bg-gradient-to-br from-cyan-500/20 to-purple-500/20 flex items-center justify-center">
                       <span className="gradient-text text-xl font-bold">{item.step}</span>
                     </div>
-                    <h3 className="text-white font-semibold text-lg mb-2">{item.title}</h3>
-                    <p className="text-white/50 text-sm">{item.description}</p>
+                    <h3 className="text-slate-800 font-semibold text-lg mb-2">{item.title}</h3>
+                    <p className="text-slate-500 text-sm">{item.description}</p>
                   </div>
                 ))}
               </div>
@@ -77,12 +75,12 @@ export default function Home() {
           </section>
 
           {/* Understanding DPI Section */}
-          <section className="section border-t border-white/5">
+          <section className="section border-t border-slate-200">
             <div className="max-w-4xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-bold text-center mb-4">
-                Understanding <span className="gradient-text">DPI and PPI</span>
+                <span className="gradient-text">Understanding DPI and PPI</span>
               </h2>
-              <p className="text-white/60 text-center mb-12 max-w-2xl mx-auto">
+              <p className="text-slate-500 text-center mb-12 max-w-2xl mx-auto">
                 DPI (Dots Per Inch) and PPI (Pixels Per Inch) are measurements that determine the resolution 
                 and quality of your digital images and prints. Understanding these values is crucial for 
                 professional results.
@@ -91,57 +89,57 @@ export default function Home() {
               <div className="glass-card p-8">
                 <div className="grid md:grid-cols-2 gap-8">
                   <div>
-                    <h3 className="text-xl font-semibold text-white mb-4 flex items-center gap-2">
-                      <span className="w-2 h-2 rounded-full bg-cyan-400" />
+                    <h3 className="text-xl font-semibold text-slate-800 mb-4 flex items-center gap-2">
+                      <span className="w-2 h-2 rounded-full bg-cyan-500" />
                       Common DPI Values
                     </h3>
                     <ul className="space-y-3">
                       <li className="flex items-start gap-3">
-                        <span className="text-cyan-400 font-mono font-bold mt-0.5">72</span>
+                        <span className="text-cyan-600 font-mono font-bold mt-0.5">72</span>
                         <div>
-                          <span className="text-white font-medium">Web Standard</span>
-                          <p className="text-white/50 text-sm">Traditional web resolution, ideal for screen display</p>
+                          <span className="text-slate-800 font-medium">Web Standard</span>
+                          <p className="text-slate-500 text-sm">Traditional web resolution, ideal for screen display</p>
                         </div>
                       </li>
                       <li className="flex items-start gap-3">
-                        <span className="text-cyan-400 font-mono font-bold mt-0.5">96</span>
+                        <span className="text-cyan-600 font-mono font-bold mt-0.5">96</span>
                         <div>
-                          <span className="text-white font-medium">Windows Default</span>
-                          <p className="text-white/50 text-sm">Standard Windows display, common for digital documents</p>
+                          <span className="text-slate-800 font-medium">Windows Default</span>
+                          <p className="text-slate-500 text-sm">Standard Windows display, common for digital documents</p>
                         </div>
                       </li>
                       <li className="flex items-start gap-3">
-                        <span className="text-purple-400 font-mono font-bold mt-0.5">150</span>
+                        <span className="text-purple-600 font-mono font-bold mt-0.5">150</span>
                         <div>
-                          <span className="text-white font-medium">Medium Print</span>
-                          <p className="text-white/50 text-sm">Good quality printing, suitable for most documents</p>
+                          <span className="text-slate-800 font-medium">Medium Print</span>
+                          <p className="text-slate-500 text-sm">Good quality printing, suitable for most documents</p>
                         </div>
                       </li>
                       <li className="flex items-start gap-3">
-                        <span className="text-purple-400 font-mono font-bold mt-0.5">300</span>
+                        <span className="text-purple-600 font-mono font-bold mt-0.5">300</span>
                         <div>
-                          <span className="text-white font-medium">High Quality Print</span>
-                          <p className="text-white/50 text-sm">Professional printing, magazines, and photography</p>
+                          <span className="text-slate-800 font-medium">High Quality Print</span>
+                          <p className="text-slate-500 text-sm">Professional printing, magazines, and photography</p>
                         </div>
                       </li>
                     </ul>
                   </div>
                   <div>
-                    <h3 className="text-xl font-semibold text-white mb-4 flex items-center gap-2">
-                      <span className="w-2 h-2 rounded-full bg-purple-400" />
+                    <h3 className="text-xl font-semibold text-slate-800 mb-4 flex items-center gap-2">
+                      <span className="w-2 h-2 rounded-full bg-purple-500" />
                       The Formula
                     </h3>
-                    <div className="bg-white/5 rounded-lg p-4 mb-4">
-                      <p className="text-white/80 font-mono text-center">
-                        <span className="text-cyan-400">Pixels</span> = <span className="text-purple-400">Inches</span> × <span className="text-green-400">DPI</span>
+                    <div className="bg-slate-100 rounded-lg p-4 mb-4">
+                      <p className="text-slate-700 font-mono text-center">
+                        <span className="text-cyan-600">Pixels</span> = <span className="text-purple-600">Inches</span> × <span className="text-green-600">DPI</span>
                       </p>
                     </div>
-                    <p className="text-white/60 text-sm mb-4">
+                    <p className="text-slate-500 text-sm mb-4">
                       For example, to convert 8.5 inches to pixels at 300 DPI:
                     </p>
-                    <div className="bg-white/5 rounded-lg p-4">
-                      <p className="text-white/80 font-mono text-center">
-                        8.5 × 300 = <span className="text-cyan-400 font-bold">2,550 pixels</span>
+                    <div className="bg-slate-100 rounded-lg p-4">
+                      <p className="text-slate-700 font-mono text-center">
+                        8.5 × 300 = <span className="text-cyan-600 font-bold">2,550 pixels</span>
                       </p>
                     </div>
                   </div>
@@ -154,14 +152,14 @@ export default function Home() {
           </section>
 
           {/* Common Sizes Reference - Now Dynamic */}
-          <section className="section border-t border-white/5">
+          <section className="section border-t border-slate-200">
             <div className="max-w-4xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-bold text-center mb-4">
-                Common Paper & Photo <span className="gradient-text">Size Reference</span>
+                <span className="gradient-text">Common Paper & Photo Size Reference</span>
               </h2>
-              <p className="text-white/60 text-center mb-8 max-w-2xl mx-auto">
+              <p className="text-slate-500 text-center mb-8 max-w-2xl mx-auto">
                 Quick reference for popular paper sizes like A4, Letter (8.5×11), and photo sizes (4×6, 5×7, 8×10). 
-                <span className="text-cyan-400 font-medium"> Values update automatically</span> when you change the DPI above.
+                <span className="text-cyan-600 font-medium"> Values update automatically</span> when you change the DPI above.
               </p>
 
               {/* Dynamic Size Table Component */}
@@ -170,12 +168,12 @@ export default function Home() {
           </section>
 
           {/* Use Cases Section */}
-          <section className="section border-t border-white/5">
+          <section className="section border-t border-slate-200">
             <div className="max-w-4xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-bold text-center mb-4">
-                Who Uses an <span className="gradient-text">Inches to Pixels Converter?</span>
+                <span className="gradient-text">Who Uses an Inches to Pixels Converter?</span>
               </h2>
-              <p className="text-white/60 text-center mb-12 max-w-2xl mx-auto">
+              <p className="text-slate-500 text-center mb-12 max-w-2xl mx-auto">
                 Our pixel converter calculator is trusted by professionals and hobbyists alike 
                 for accurate measurements in their digital and print projects.
               </p>
@@ -206,8 +204,8 @@ export default function Home() {
                   <div key={item.title} className="glass-card p-6 flex gap-4">
                     <span className="text-3xl">{item.icon}</span>
                     <div>
-                      <h3 className="text-white font-semibold text-lg mb-2">{item.title}</h3>
-                      <p className="text-white/50 text-sm">{item.description}</p>
+                      <h3 className="text-slate-800 font-semibold text-lg mb-2">{item.title}</h3>
+                      <p className="text-slate-500 text-sm">{item.description}</p>
                     </div>
                   </div>
                 ))}
@@ -216,12 +214,12 @@ export default function Home() {
           </section>
 
           {/* FAQ Section */}
-          <section className="section border-t border-white/5">
+          <section className="section border-t border-slate-200">
             <div className="max-w-4xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-bold text-center mb-4">
-                Frequently Asked <span className="gradient-text">Questions</span>
+                <span className="gradient-text">Frequently Asked Questions</span>
               </h2>
-              <p className="text-white/60 text-center mb-12 max-w-2xl mx-auto">
+              <p className="text-slate-500 text-center mb-12 max-w-2xl mx-auto">
                 Find answers to common questions about converting between inches and pixels.
               </p>
 
@@ -260,9 +258,9 @@ export default function Home() {
                     itemType="https://schema.org/Question"
                   >
                     <summary className="flex items-center justify-between p-6 cursor-pointer list-none">
-                      <h3 className="text-white font-medium pr-4" itemProp="name">{faq.question}</h3>
+                      <h3 className="text-slate-800 font-medium pr-4" itemProp="name">{faq.question}</h3>
                       <svg 
-                        className="w-5 h-5 text-white/40 group-open:rotate-180 transition-transform flex-shrink-0" 
+                        className="w-5 h-5 text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0" 
                         fill="none" 
                         stroke="currentColor" 
                         viewBox="0 0 24 24"
@@ -271,7 +269,7 @@ export default function Home() {
                       </svg>
                     </summary>
                     <div 
-                      className="px-6 pb-6 text-white/80"
+                      className="px-6 pb-6 text-slate-600"
                       itemScope 
                       itemProp="acceptedAnswer" 
                       itemType="https://schema.org/Answer"
@@ -285,12 +283,12 @@ export default function Home() {
           </section>
 
           {/* CTA Section */}
-          <section className="section border-t border-white/5">
+          <section className="section border-t border-slate-200">
             <div className="max-w-2xl mx-auto text-center">
               <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                Ready to <span className="gradient-text">Convert?</span>
+                <span className="gradient-text">Ready to Convert?</span>
               </h2>
-              <p className="text-white/60 mb-8">
+              <p className="text-slate-500 mb-8">
                 Our inches to pixels converter is always free to use. 
                 Bookmark this page for quick access whenever you need accurate conversions.
               </p>

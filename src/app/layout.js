@@ -69,12 +69,6 @@ export const metadata = {
     description: 'Free online inches to pixels converter. Calculate pixels at any DPI for web and print design.',
     images: ['/og-image.png'],
   },
-  alternates: {
-    canonical: 'https://inchestopixels.com',
-  },
-  verification: {
-    google: 'your-google-verification-code',
-  },
 };
 
 // JSON-LD Structured Data
@@ -104,9 +98,8 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={inter.variable}>
       <head>
-        <link rel="icon" href="/favicon.ico" sizes="any" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-        <meta name="theme-color" content="#0a0a0f" />
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <meta name="theme-color" content="#ffffff" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

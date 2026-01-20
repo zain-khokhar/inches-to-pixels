@@ -5,13 +5,13 @@ import Image from 'next/image';
 export default function DpiComparison() {
   return (
     <div className="mt-8">
-      <h3 className="text-xl font-semibold text-white mb-4 flex items-center gap-2">
-        <span className="w-2 h-2 rounded-full bg-gradient-to-r from-cyan-400 to-purple-500" />
+      <h3 className="text-xl font-semibold text-slate-800 mb-4 flex items-center gap-2">
+        <span className="w-2 h-2 rounded-full bg-gradient-to-r from-cyan-500 to-purple-500" />
         Visual DPI Comparison
       </h3>
       
       {/* DPI Example Image */}
-      <div className="relative rounded-xl overflow-hidden border border-white/10">
+      <div className="relative rounded-xl overflow-hidden border border-slate-200">
         <Image
           src="/DPI-example-pic.jpg"
           alt="DPI comparison showing low resolution pixelated image on the left (Before) vs high resolution sharp image on the right (After)"
@@ -43,11 +43,11 @@ export default function DpiComparison() {
       </div>
 
       {/* Caption */}
-      <div className="mt-4 p-4 bg-gradient-to-r from-cyan-500/5 to-purple-500/5 rounded-lg border border-white/5">
-        <p className="text-white/60 text-sm text-center">
-          <span className="text-cyan-400 font-medium">Higher DPI</span> means more pixels per inch, resulting in 
-          <span className="text-green-400 font-medium"> sharper images</span> and 
-          <span className="text-green-400 font-medium"> smoother details</span>. 
+      <div className="mt-4 p-4 bg-gradient-to-r from-cyan-500/5 to-purple-500/5 rounded-lg border border-slate-200">
+        <p className="text-slate-600 text-sm text-center">
+          <span className="text-cyan-600 font-medium">Higher DPI</span> means more pixels per inch, resulting in 
+          <span className="text-green-600 font-medium"> sharper images</span> and 
+          <span className="text-green-600 font-medium"> smoother details</span>. 
           For print, use 300 DPI. For web, 72-96 DPI is standard.
         </p>
       </div>
