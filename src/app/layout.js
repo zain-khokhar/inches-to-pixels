@@ -8,7 +8,7 @@ const inter = Inter({
 });
 
 export const metadata = {
-  metadataBase: new URL('https://inchestopixels.com'),
+  metadataBase: new URL('https://inches-to-pixels.vercel.app/'),
   title: {
     default: 'Inches to Pixels Converter | Free Online DPI Calculator',
     template: '%s | Inches to Pixels'
@@ -50,7 +50,7 @@ export const metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://inchestopixels.com',
+    url: 'https://inches-to-pixels.vercel.app/',
     siteName: 'Inches to Pixels',
     title: 'Inches to Pixels Converter | Free Online DPI Calculator',
     description: 'Free online inches to pixels converter. Calculate pixels at any DPI for web and print design.',
@@ -77,7 +77,7 @@ const jsonLd = {
   '@type': 'WebApplication',
   name: 'Inches to Pixels Converter',
   description: 'Free online tool to convert inches to pixels and pixels to inches at various DPI settings.',
-  url: 'https://inchestopixels.com',
+  url: 'https://inches-to-pixels.vercel.app/',
   applicationCategory: 'UtilityApplication',
   operatingSystem: 'Any',
   offers: {

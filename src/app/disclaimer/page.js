@@ -21,7 +21,7 @@ export default function DisclaimerPage() {
         </svg>
       ),
       title: 'General Disclaimer',
-      content: `The information and tools provided on Inches to Pixels (inchestopixels.com) are for general informational purposes only. While we strive to provide accurate and up-to-date information, we make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability of the website or the information, products, services, or related graphics contained on the website.`
+      content: `The information and tools provided on Inches to Pixels (inches-to-pixels.vercel.app/) are for general informational purposes only. While we strive to provide accurate and up-to-date information, we make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability of the website or the information, products, services, or related graphics contained on the website.`
     },
     {
       icon: (

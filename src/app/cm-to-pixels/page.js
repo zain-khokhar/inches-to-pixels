@@ -26,7 +26,7 @@ const jsonLd = {
   '@type': 'WebApplication',
   name: 'CM to Pixels Converter',
   description: 'Free online tool to convert centimeters to pixels at various DPI settings.',
-  url: 'https://inchestopixels.com/cm-to-pixels',
+  url: 'https://inches-to-pixels.vercel.app//cm-to-pixels',
   applicationCategory: 'UtilityApplication',
   operatingSystem: 'Any',
   offers: {

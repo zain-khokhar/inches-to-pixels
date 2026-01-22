@@ -60,7 +60,7 @@ export default function PrivacyPolicyPage() {
                   <p className="text-slate-600 leading-relaxed mb-4">
                     Welcome to Inches to Pixels (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;). We are committed to protecting your privacy 
                     and ensuring transparency about how we handle information when you use our website at 
-                    inchestopixels.com (the &quot;Service&quot;).
+                    inches-to-pixels.vercel.app/ (the &quot;Service&quot;).
                   </p>
                   <p className="text-slate-600 leading-relaxed">
                     This Privacy Policy describes our practices regarding the collection, use, and disclosure 

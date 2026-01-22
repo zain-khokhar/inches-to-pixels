@@ -71,7 +71,7 @@ export default function ContactPage() {
                       </div>
                       <div>
                         <h3 className="text-slate-800 font-semibold">Email Us</h3>
-                        <p className="text-slate-500 text-sm">hello@inchestopixels.com</p>
+                        <p className="text-slate-500 text-sm">hello@inches-to-pixels.vercel.app/</p>
                       </div>
                     </div>
                   </div>

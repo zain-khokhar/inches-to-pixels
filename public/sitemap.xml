@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Main Pages -->
   <url>
-    <loc>https://inchestopixels.com/</loc>
+    <loc>https://inches-to-pixels.vercel.app/</loc>
     <lastmod>2026-01-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -10,19 +10,19 @@
   
   <!-- Converter Tools -->
   <url>
-    <loc>https://inchestopixels.com/mm-to-pixels</loc>
+    <loc>https://inches-to-pixels.vercel.app/mm-to-pixels</loc>
     <lastmod>2026-01-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://inchestopixels.com/cm-to-pixels</loc>
+    <loc>https://inches-to-pixels.vercel.app/cm-to-pixels</loc>
     <lastmod>2026-01-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://inchestopixels.com/pt-to-pixels</loc>
+    <loc>https://inches-to-pixels.vercel.app/pt-to-pixels</loc>
     <lastmod>2026-01-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -30,13 +30,13 @@
   
   <!-- Informational Pages -->
   <url>
-    <loc>https://inchestopixels.com/about</loc>
+    <loc>https://inches-to-pixels.vercel.app/about</loc>
     <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://inchestopixels.com/contact</loc>
+    <loc>https://inches-to-pixels.vercel.app/contact</loc>
     <lastmod>2026-01-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -44,25 +44,25 @@
   
   <!-- Legal/Policy Pages -->
   <url>
-    <loc>https://inchestopixels.com/privacy</loc>
+    <loc>https://inches-to-pixels.vercel.app/privacy</loc>
     <lastmod>2026-01-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://inchestopixels.com/terms</loc>
+    <loc>https://inches-to-pixels.vercel.app/terms</loc>
     <lastmod>2026-01-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://inchestopixels.com/disclaimer</loc>
+    <loc>https://inches-to-pixels.vercel.app/disclaimer</loc>
     <lastmod>2026-01-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://inchestopixels.com/cookies</loc>
+    <loc>https://inches-to-pixels.vercel.app/cookies</loc>
     <lastmod>2026-01-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>

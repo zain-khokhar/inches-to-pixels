@@ -1,11 +1,11 @@
-# Robots.txt for inchestopixels.com
+# Robots.txt for inches-to-pixels.vercel.app/
 
 # Allow all crawlers
 User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://inchestopixels.com/sitemap.xml
+Sitemap: https://inches-to-pixels.vercel.app//sitemap.xml
 
 # Disallow admin and API routes (if any)
 Disallow: /api/

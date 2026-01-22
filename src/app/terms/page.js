@@ -21,7 +21,7 @@ export default function TermsOfServicePage() {
         </svg>
       ),
       title: 'Acceptance of Terms',
-      content: `By accessing and using Inches to Pixels ("the Service") at inchestopixels.com, you accept and agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please do not use our Service.
+      content: `By accessing and using Inches to Pixels ("the Service") at inches-to-pixels.vercel.app/, you accept and agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please do not use our Service.
 
 These Terms apply to all visitors, users, and others who access or use the Service. We reserve the right to update these Terms at any time. Continued use of the Service following any changes constitutes acceptance of those changes.`
     },

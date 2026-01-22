@@ -27,7 +27,7 @@ const jsonLd = {
   '@type': 'WebApplication',
   name: 'PT to Pixels Converter',
   description: 'Free online tool to convert points to pixels at various DPI settings.',
-  url: 'https://inchestopixels.com/pt-to-pixels',
+  url: 'https://inches-to-pixels.vercel.app//pt-to-pixels',
   applicationCategory: 'UtilityApplication',
   operatingSystem: 'Any',
   offers: {

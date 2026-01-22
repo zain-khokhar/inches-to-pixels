@@ -26,7 +26,7 @@ const jsonLd = {
   '@type': 'WebApplication',
   name: 'MM to Pixels Converter',
   description: 'Free online tool to convert millimeters to pixels at various DPI settings.',
-  url: 'https://inchestopixels.com/mm-to-pixels',
+  url: 'https://inches-to-pixels.vercel.app//mm-to-pixels',
   applicationCategory: 'UtilityApplication',
   operatingSystem: 'Any',
   offers: {
